@@ -25,3 +25,7 @@ Welcome to the SGmod wiki!
 ### Gate overloader:
 * Only works when level and at correct height
 * Doesn't seem to play nice with GMod peer-to-peer type sandbox
+
+## Other Entities
+### Atlantis Transporter:
+* Sound effect for doors closing seems to play at constant volume regardless of distance away
