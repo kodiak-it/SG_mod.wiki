@@ -26,6 +26,10 @@ Welcome to the SGmod wiki!
 * Only works when level and at correct height
 * Doesn't seem to play nice with GMod peer-to-peer type sandbox
 
+## Stargates
+* Textures seem to flicker on most gates
+
+
 ## Other Entities
 ### Atlantis Transporter:
 * Sound effect for doors closing seems to play at constant volume regardless of distance away
